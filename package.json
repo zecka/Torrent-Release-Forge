@@ -1,0 +1,21 @@
+{
+  "name": "torrent-release-forge",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "create-torrent": "^6.1.0",
+    "dotenv": "^16.4.0",
+    "execa": "^8.0.0",
+    "inquirer": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/create-torrent": "^6.1.1",
+    "@types/inquirer": "^9.0.9",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@8.15.6+sha1.8105075ad0aa306138be128c017e9c41e28ecffa"
+}
